@@ -1,0 +1,34 @@
+{
+  "jokes": [
+    {
+      "id": "1",
+      "type": "general",
+      "setup": "Why did the chicken cross the road?",
+      "punchline": "To get to the other side!"
+    },
+    {
+      "id": "2",
+      "type": "programming",
+      "setup": "Why do programmers prefer dark mode?",
+      "punchline": "Because light attracts bugs!"
+    },
+    {
+      "id": "3",
+      "type": "general",
+      "setup": "What do you call a bear with no teeth?",
+      "punchline": "A gummy bear!"
+    },
+    {
+      "id": "4",
+      "type": "programming",
+      "setup": "Why did the programmer quit his job?",
+      "punchline": "Because he didn't get arrays!"
+    },
+    {
+      "id": "5",
+      "type": "general",
+      "setup": "What do you call cheese that isn't yours?",
+      "punchline": "Nacho cheese!"
+    }
+  ]
+}
